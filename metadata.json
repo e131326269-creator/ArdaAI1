@@ -1,0 +1,7 @@
+{
+  "name": "Gemini AI Assistant",
+  "description": "A comprehensive AI assistant featuring text chat with search grounding, image generation, video creation via Veo, and real-time voice conversation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
